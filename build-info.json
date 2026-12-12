@@ -1,7 +1,7 @@
 {
-  "revision": "20261212-pages02",
-  "sourceRevision": "20261212-local24",
-  "builtAt": "2026-12-12T20:31:14.060479",
+  "revision": "20261212-pages03",
+  "sourceRevision": "20261212-local25",
+  "builtAt": "2026-12-12T21:04:05.747929",
   "pages": [
     "index.html",
     "pvp.html",
@@ -21,5 +21,10 @@
     "catalog-soul": 36,
     "catalog-talent": 76
   },
-  "mode": "public-static-readonly"
+  "mode": "public-static-readonly",
+  "scripts": {
+    "data": "assets/js/site-data.b7be7c235048b8e9.js",
+    "app": "assets/js/site-app.c010e2b8d1a05eb5.js"
+  },
+  "portraits": "independent-lazy-images"
 }
