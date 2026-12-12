@@ -1,7 +1,7 @@
 {
-  "revision": "20261212-pages03",
+  "revision": "20261212-pages04",
   "sourceRevision": "20261212-local25",
-  "builtAt": "2026-12-12T21:04:05.747929",
+  "builtAt": "2026-12-12T21:21:26.008126",
   "pages": [
     "index.html",
     "pvp.html",
@@ -24,7 +24,7 @@
   "mode": "public-static-readonly",
   "scripts": {
     "data": "assets/js/site-data.b7be7c235048b8e9.js",
-    "app": "assets/js/site-app.c010e2b8d1a05eb5.js"
+    "app": "assets/js/site-app.59c6de350950317d.js"
   },
   "portraits": "independent-lazy-images"
 }
