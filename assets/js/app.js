@@ -226,8 +226,35 @@
   const ph = (text, cls) =>
     `<span class="${cls} placeholder" aria-hidden="true">${esc((text || "?").slice(0, 1))}</span>`;
 
+  // 榜单使用一张合并缩略图；详情和导出仍读取原图。
+  const portraitAtlas = window.SNVX_PORTRAIT_ATLAS;
+  if (portraitAtlas && ["pvp", "pve"].includes(page)) {
+    const image = new Image();
+    image.fetchPriority = "high";
+    image.onload = () => { portraitAtlas.ready = true; };
+    image.onerror = () => {
+      portraitAtlas.failed = true;
+      document.querySelectorAll(".portrait-atlas[data-portrait-src]").forEach((placeholder) => {
+        const fallback = document.createElement("img");
+        fallback.className = "tier-avatar";
+        fallback.alt = placeholder.getAttribute("aria-label") || "";
+        fallback.loading = "lazy";
+        fallback.decoding = "async";
+        fallback.src = placeholder.dataset.portraitSrc;
+        placeholder.replaceWith(fallback);
+      });
+    };
+    image.src = portraitAtlas.src;
+  }
   function imgTag(src, cls, alt) {
     if (!src) return ph(alt, cls);
+    const point = cls === "tier-avatar" && !portraitAtlas?.failed && portraitAtlas?.items[src];
+    if (point) {
+      const a = portraitAtlas;
+      const x = point[0] / (a.width - a.size) * 100;
+      const y = point[1] / (a.height - a.size) * 100;
+      return `<span class="tier-avatar portrait-atlas" role="img" aria-label="${esc(alt || "")}" data-portrait-src="${esc(src)}" style="background-image:url('${esc(a.src)}');background-size:${a.width / a.size * 100}% ${a.height / a.size * 100}%;background-position:${x}% ${y}%"></span>`;
+    }
     return `<img class="${cls}" src="${esc(src)}" alt="${esc(
       alt || "",
     )}" loading="lazy" decoding="async">`;
