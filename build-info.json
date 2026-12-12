@@ -1,0 +1,25 @@
+{
+  "revision": "20261212-pages01",
+  "sourceRevision": "20261212-local23",
+  "builtAt": "2026-12-12T19:27:45.401444",
+  "pages": [
+    "index.html",
+    "pvp.html",
+    "pve.html",
+    "longmai.html",
+    "yinghun.html",
+    "mount.html",
+    "weapon.html",
+    "catalog.html",
+    "gameplay.html"
+  ],
+  "records": {
+    "heroDetails": 156,
+    "weapons": 70,
+    "catalog-hero": 557,
+    "catalog-mount": 16,
+    "catalog-soul": 36,
+    "catalog-talent": 76
+  },
+  "mode": "public-static-readonly"
+}
