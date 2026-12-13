@@ -492,34 +492,44 @@
       );
     }),
   );
-  function recommendationFor(hero, kind, live = false) {
+  function recommendationFor(hero, kind) {
     const ctx = recommendationContext.get(hero);
     const catalogue = window.SNVX_RECOMMENDATIONS;
     const base = catalogue?.rows[ctx?.key];
     if (!base) return null;
-    // 统一推荐只给实际MR／PUR品质；拖动到其他梯度也不会改变品质判断。
-    const quality =
-      originalProfile(hero)?.quality ||
+    const profile = originalProfile(hero);
+    const quality = profile?.quality ||
       window.SNVX_CATALOG?.categories.hero.find((entry) => String(entry.id) === String(hero.heroId))
         ?.tags[0];
-    if (!base.customQuality || !["MR", "PUR"].includes(quality) || !catalogue.customQuality)
-      return base;
-    const defaults = catalogue.customQuality;
-    let column = live ? window.SNVX_BOARD?.config(kind)?.points[ctx.key]?.column : null;
-    if (!column)
-      column =
+    let recommendation = base;
+    // MR／PUR按当前保存或正在调整的榜单列取推荐，普通武将沿用原表。
+    if (base.customQuality && ["MR", "PUR"].includes(quality) && catalogue.customQuality) {
+      const defaults = catalogue.customQuality;
+      const column = window.SNVX_BOARD?.config(kind)?.points[ctx.key]?.column ||
         window.SNVX_BOARD?.columnFor(kind, hero, ctx.section) ||
         (/输出|攻击/.test(hero.role || "") ? "output" : "support");
-    const role = defaults[column];
-    return {
-      ...base,
-      wuling: defaults.weapons,
-      star: defaults.star,
-      mounts: defaults.mounts,
-      souls: role.souls || base.souls,
-      talentSlots: role.talentSlots,
-      customRole: column === "output" ? "输出" : "辅助",
-    };
+      const role = defaults[column];
+      recommendation = {
+        ...base,
+        wuling: defaults.weapons,
+        star: defaults.star,
+        mounts: defaults.mounts,
+        souls: role.souls || base.souls,
+        talentSlots: role.talentSlots,
+        customRole: column === "output" ? "输出" : "辅助",
+      };
+    }
+    // 与节奏榜的“血／主属性转血”角标使用同一判断，追加而不覆盖打架英魂。
+    const conversionSoul = catalogue.powerConversionSoul;
+    if (conversionSoul && profile?.abilities?.conversions?.some((item) => item.key === "hp")) {
+      const souls = [...recommendation.souls];
+      const index = souls.findIndex((item) => item.kind === conversionSoul.kind &&
+        String(item.id) === String(conversionSoul.id));
+      if (index < 0) souls.push({ ...conversionSoul });
+      else souls[index] = { ...souls[index], context: conversionSoul.context };
+      recommendation = { ...recommendation, souls };
+    }
+    return recommendation;
   }
   function recommendationSearchText(hero, kind) {
     const r = recommendationFor(hero, kind);
@@ -558,7 +568,7 @@
       .join("")}</ul>`;
   }
   function textRecommendations(hero, kind) {
-    const r = recommendationFor(hero, kind, true);
+    const r = recommendationFor(hero, kind);
     if (!r) return "";
     const field = (label, html) =>
       `<div class="detail-field recommendation-field"><div class="detail-label">${label}</div><div class="detail-value">${html}</div></div>`;

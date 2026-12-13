@@ -48967,7 +48967,7 @@ window.SNVX_CATALOG = {
 // 推荐文字维护文件：保留原表建议；原始图片与data.js不改。
 window.SNVX_RECOMMENDATIONS = {
   "meta": {
-    "updated": "2026-12-11",
+    "updated": "2026-12-13",
     "source": "工作簿(1).xlsx原始推荐 + 当前2026配置名称",
     "equipmentLegend": "装备编号1、2、3为攻击装备；4、5、6为生存装备，提供防御、物理抗性、法术抗性、血量等属性。拉满=六件全满；123=只将前三件拉满；其他编号同理。",
     "starLegend": "此处星级仅指上方推荐适配的武灵体，不是武将星级。多件备选未分别标注时，不额外推定各自星级。"
@@ -54702,7 +54702,7 @@ window.SNVX_RECOMMENDATIONS = {
       "customQuality": "PUR"
     },
     "pve|T0【主力输出】|神之代行・冲田总司": {
-      "equipment": "原PVE表未单列装备推荐",
+      "equipment": "拉满",
       "wuling": [
         {
           "kind": "weapon",
@@ -54760,7 +54760,7 @@ window.SNVX_RECOMMENDATIONS = {
       }
     },
     "pve|T0【主力输出】|星核猎手·诸葛亮": {
-      "equipment": "原PVE表未单列装备推荐",
+      "equipment": "拉满",
       "wuling": [
         {
           "kind": "weapon",
@@ -54817,7 +54817,7 @@ window.SNVX_RECOMMENDATIONS = {
       }
     },
     "pve|T0【主力输出】|冰沐晴海・马超": {
-      "equipment": "原PVE表未单列装备推荐",
+      "equipment": "拉满",
       "wuling": [
         {
           "kind": "weapon",
@@ -54868,7 +54868,7 @@ window.SNVX_RECOMMENDATIONS = {
       }
     },
     "pve|T0【主力输出】|星海黄忠": {
-      "equipment": "原PVE表未单列装备推荐",
+      "equipment": "拉满",
       "wuling": [
         {
           "kind": "weapon",
@@ -54925,7 +54925,7 @@ window.SNVX_RECOMMENDATIONS = {
       }
     },
     "pve|T0【主力输出】|汉高祖·刘邦": {
-      "equipment": "原PVE表未单列装备推荐",
+      "equipment": "拉满",
       "wuling": [
         {
           "kind": "weapon",
@@ -54984,7 +54984,7 @@ window.SNVX_RECOMMENDATIONS = {
       }
     },
     "pve|T0【主力输出】|大贤良师・张角": {
-      "equipment": "原PVE表未单列装备推荐",
+      "equipment": "拉满",
       "wuling": [
         {
           "kind": "weapon",
@@ -55043,7 +55043,7 @@ window.SNVX_RECOMMENDATIONS = {
       }
     },
     "pve|T0【主力输出】|高渐离": {
-      "equipment": "原PVE表未单列装备推荐",
+      "equipment": "拉满",
       "wuling": [
         {
           "kind": "weapon",
@@ -55093,7 +55093,7 @@ window.SNVX_RECOMMENDATIONS = {
       }
     },
     "pve|T0【前期伴侣（毒：百分比伤害）PVE特殊t0】|褒姒": {
-      "equipment": "原PVE表未单列装备推荐",
+      "equipment": "拉满",
       "wuling": [
         {
           "kind": "weapon",
@@ -55144,7 +55144,7 @@ window.SNVX_RECOMMENDATIONS = {
       }
     },
     "pve|T0【前期伴侣（毒：百分比伤害）PVE特殊t0】|奈亚拉托提普": {
-      "equipment": "原PVE表未单列装备推荐",
+      "equipment": "拉满",
       "wuling": [
         {
           "kind": "weapon",
@@ -55190,7 +55190,7 @@ window.SNVX_RECOMMENDATIONS = {
       }
     },
     "pve|T0【前期伴侣（毒：百分比伤害）PVE特殊t0】|阿撒托斯": {
-      "equipment": "原PVE表未单列装备推荐",
+      "equipment": "拉满",
       "wuling": [
         {
           "kind": "weapon",
@@ -55212,7 +55212,7 @@ window.SNVX_RECOMMENDATIONS = {
       }
     },
     "pve|T0【前期伴侣（毒：百分比伤害）PVE特殊t0】|士燮": {
-      "equipment": "原PVE表未单列装备推荐",
+      "equipment": "拉满",
       "wuling": [
         {
           "kind": "weapon",
@@ -55241,7 +55241,7 @@ window.SNVX_RECOMMENDATIONS = {
       }
     },
     "pve|T0【前期伴侣（毒：百分比伤害）PVE特殊t0】|神机鬼谋・郭嘉": {
-      "equipment": "原PVE表未单列装备推荐",
+      "equipment": "拉满",
       "wuling": [
         {
           "kind": "weapon",
@@ -55300,7 +55300,7 @@ window.SNVX_RECOMMENDATIONS = {
       }
     },
     "pve|T0【前期伴侣（毒：百分比伤害）PVE特殊t0】|邪魔之祖": {
-      "equipment": "原PVE表未单列装备推荐",
+      "equipment": "拉满",
       "wuling": [
         {
           "kind": "weapon",
@@ -55339,7 +55339,7 @@ window.SNVX_RECOMMENDATIONS = {
       }
     },
     "pve|T0【前期伴侣（毒：百分比伤害）PVE特殊t0】|李儒": {
-      "equipment": "原PVE表未单列装备推荐",
+      "equipment": "拉满",
       "wuling": [
         {
           "kind": "weapon",
@@ -55378,7 +55378,7 @@ window.SNVX_RECOMMENDATIONS = {
       }
     },
     "pve|T0【前期伴侣（毒：百分比伤害）PVE特殊t0】|李儒（UR）": {
-      "equipment": "原PVE表未单列装备推荐",
+      "equipment": "拉满",
       "wuling": [
         {
           "kind": "weapon",
@@ -55417,7 +55417,7 @@ window.SNVX_RECOMMENDATIONS = {
       }
     },
     "pve|T1【强力增伤辅助】|杀神・白起": {
-      "equipment": "原PVE表未单列装备推荐",
+      "equipment": "拉满",
       "wuling": [
         {
           "kind": "weapon",
@@ -55481,7 +55481,7 @@ window.SNVX_RECOMMENDATIONS = {
       }
     },
     "pve|T1【强力增伤辅助】|对影独酌・李白": {
-      "equipment": "原PVE表未单列装备推荐",
+      "equipment": "拉满",
       "wuling": [
         {
           "kind": "weapon",
@@ -55538,7 +55538,7 @@ window.SNVX_RECOMMENDATIONS = {
       }
     },
     "pve|T1【强力增伤辅助】|三界封神・太公望": {
-      "equipment": "原PVE表未单列装备推荐",
+      "equipment": "拉满",
       "wuling": [],
       "star": null,
       "souls": [],
@@ -55552,7 +55552,7 @@ window.SNVX_RECOMMENDATIONS = {
       }
     },
     "pve|T1【强力增伤辅助】|冬雪孤舟・杜甫": {
-      "equipment": "原PVE表未单列装备推荐",
+      "equipment": "拉满",
       "wuling": [],
       "star": null,
       "souls": [
@@ -55597,7 +55597,7 @@ window.SNVX_RECOMMENDATIONS = {
       }
     },
     "pve|T1【强力增伤辅助】|梦杜甫": {
-      "equipment": "原PVE表未单列装备推荐",
+      "equipment": "拉满",
       "wuling": [
         {
           "kind": "weapon",
@@ -55656,7 +55656,7 @@ window.SNVX_RECOMMENDATIONS = {
       }
     },
     "pve|T1【强力增伤辅助】|朱儁": {
-      "equipment": "原PVE表未单列装备推荐",
+      "equipment": "拉满",
       "wuling": [],
       "star": null,
       "souls": [],
@@ -55694,7 +55694,7 @@ window.SNVX_RECOMMENDATIONS = {
       }
     },
     "pve|T1【强力增伤辅助】|羊祜": {
-      "equipment": "原PVE表未单列装备推荐",
+      "equipment": "拉满",
       "wuling": [],
       "star": null,
       "souls": [],
@@ -55733,7 +55733,7 @@ window.SNVX_RECOMMENDATIONS = {
       }
     },
     "pve|T1【强力增伤辅助】|福利姬": {
-      "equipment": "原PVE表未单列装备推荐",
+      "equipment": "拉满",
       "wuling": [
         {
           "kind": "weapon",
@@ -55779,7 +55779,7 @@ window.SNVX_RECOMMENDATIONS = {
       }
     },
     "pve|T1【强力增伤辅助】|晓月白露・貂蝉": {
-      "equipment": "原PVE表未单列装备推荐",
+      "equipment": "拉满",
       "wuling": [
         {
           "kind": "weapon",
@@ -55838,7 +55838,7 @@ window.SNVX_RECOMMENDATIONS = {
       }
     },
     "pve|T1【强力增伤辅助】|界刘备": {
-      "equipment": "原PVE表未单列装备推荐",
+      "equipment": "拉满",
       "wuling": [
         {
           "kind": "weapon",
@@ -55891,7 +55891,7 @@ window.SNVX_RECOMMENDATIONS = {
       }
     },
     "pve|T1【强力增伤辅助】|王羲之": {
-      "equipment": "原PVE表未单列装备推荐",
+      "equipment": "拉满",
       "wuling": [
         {
           "kind": "weapon",
@@ -55913,7 +55913,7 @@ window.SNVX_RECOMMENDATIONS = {
       }
     },
     "pve|T1【强力增伤辅助】|汉武帝·刘彻": {
-      "equipment": "原PVE表未单列装备推荐",
+      "equipment": "拉满",
       "wuling": [
         {
           "kind": "weapon",
@@ -55972,7 +55972,7 @@ window.SNVX_RECOMMENDATIONS = {
       }
     },
     "pve|T1【强力增伤辅助】|汉昭烈帝・刘备": {
-      "equipment": "原PVE表未单列装备推荐",
+      "equipment": "拉满",
       "wuling": [
         {
           "kind": "weapon",
@@ -56031,7 +56031,7 @@ window.SNVX_RECOMMENDATIONS = {
       }
     },
     "pve|T1【强力增伤辅助】|春蝉清明・元稹": {
-      "equipment": "原PVE表未单列装备推荐",
+      "equipment": "拉满",
       "wuling": [
         {
           "kind": "weapon",
@@ -56090,7 +56090,7 @@ window.SNVX_RECOMMENDATIONS = {
       }
     },
     "pve|T1【强力增伤辅助】|吴夫人": {
-      "equipment": "原PVE表未单列装备推荐",
+      "equipment": "拉满",
       "wuling": [
         {
           "kind": "weapon",
@@ -56129,7 +56129,7 @@ window.SNVX_RECOMMENDATIONS = {
       }
     },
     "pve|T1【强力增伤辅助】|阿羽＆虞姬": {
-      "equipment": "原PVE表未单列装备推荐",
+      "equipment": "拉满",
       "wuling": [
         {
           "kind": "weapon",
@@ -56166,7 +56166,7 @@ window.SNVX_RECOMMENDATIONS = {
       }
     },
     "pve|T1【强力增伤辅助】|二郎神·阿羽": {
-      "equipment": "原PVE表未单列装备推荐",
+      "equipment": "拉满",
       "wuling": [
         {
           "kind": "weapon",
@@ -56217,7 +56217,7 @@ window.SNVX_RECOMMENDATIONS = {
       }
     },
     "pve|T1【强力增伤辅助】|皇甫嵩": {
-      "equipment": "原PVE表未单列装备推荐",
+      "equipment": "拉满",
       "wuling": [],
       "star": null,
       "souls": [],
@@ -56231,7 +56231,7 @@ window.SNVX_RECOMMENDATIONS = {
       }
     },
     "pve|T1【强力增伤辅助】|张鲁": {
-      "equipment": "原PVE表未单列装备推荐",
+      "equipment": "拉满",
       "wuling": [],
       "star": null,
       "souls": [],
@@ -56245,7 +56245,7 @@ window.SNVX_RECOMMENDATIONS = {
       }
     },
     "pve|T1【强力增伤辅助】|玉容袅袅·大乔小乔": {
-      "equipment": "原PVE表未单列装备推荐",
+      "equipment": "拉满",
       "wuling": [
         {
           "kind": "weapon",
@@ -56304,7 +56304,7 @@ window.SNVX_RECOMMENDATIONS = {
       }
     },
     "pve|T1【先军撤退 · 辅助】(操作起来)|东皇太一・张良": {
-      "equipment": "原PVE表未单列装备推荐",
+      "equipment": "拉满",
       "wuling": [
         {
           "kind": "weapon",
@@ -56357,7 +56357,7 @@ window.SNVX_RECOMMENDATIONS = {
       }
     },
     "pve|T1【先军撤退 · 辅助】(操作起来)|冥魂引渡・萧何": {
-      "equipment": "原PVE表未单列装备推荐",
+      "equipment": "拉满",
       "wuling": [
         {
           "kind": "weapon",
@@ -56398,7 +56398,7 @@ window.SNVX_RECOMMENDATIONS = {
       }
     },
     "pve|T1【先军撤退 · 辅助】(操作起来)|风云千载・张辽": {
-      "equipment": "原PVE表未单列装备推荐",
+      "equipment": "拉满",
       "wuling": [
         {
           "kind": "weapon",
@@ -56441,7 +56441,7 @@ window.SNVX_RECOMMENDATIONS = {
       }
     },
     "pve|T1【先军撤退 · 辅助】(操作起来)|帝辛": {
-      "equipment": "原PVE表未单列装备推荐",
+      "equipment": "拉满",
       "wuling": [],
       "star": null,
       "souls": [],
@@ -56455,7 +56455,7 @@ window.SNVX_RECOMMENDATIONS = {
       }
     },
     "pve|T1【先军撤退 · 辅助】(操作起来)|邹氏": {
-      "equipment": "原PVE表未单列装备推荐",
+      "equipment": "拉满",
       "wuling": [
         {
           "kind": "weapon",
@@ -56508,7 +56508,7 @@ window.SNVX_RECOMMENDATIONS = {
       }
     },
     "pve|T1【先军撤退 · 辅助】(操作起来)|钟繇": {
-      "equipment": "原PVE表未单列装备推荐",
+      "equipment": "拉满",
       "wuling": [],
       "star": null,
       "souls": [],
@@ -56524,7 +56524,7 @@ window.SNVX_RECOMMENDATIONS = {
       }
     },
     "pve|T1【先军撤退 · 辅助】(操作起来)|刘璋": {
-      "equipment": "原PVE表未单列装备推荐",
+      "equipment": "拉满",
       "wuling": [],
       "star": null,
       "souls": [],
@@ -56538,7 +56538,7 @@ window.SNVX_RECOMMENDATIONS = {
       }
     },
     "pve|T1【先军撤退 · 辅助】(操作起来)|荀彧": {
-      "equipment": "原PVE表未单列装备推荐",
+      "equipment": "拉满",
       "wuling": [
         {
           "kind": "weapon",
@@ -56567,7 +56567,7 @@ window.SNVX_RECOMMENDATIONS = {
       }
     },
     "pve|T1【先军撤退 · 辅助】(操作起来)|嫦娥": {
-      "equipment": "原PVE表未单列装备推荐",
+      "equipment": "拉满",
       "wuling": [],
       "star": null,
       "souls": [],
@@ -56587,7 +56587,7 @@ window.SNVX_RECOMMENDATIONS = {
       }
     },
     "pve|T2【老古董增伤辅助】|潘淑": {
-      "equipment": "原PVE表未单列装备推荐",
+      "equipment": "拉满",
       "wuling": [
         {
           "kind": "weapon",
@@ -56609,7 +56609,7 @@ window.SNVX_RECOMMENDATIONS = {
       }
     },
     "pve|T2【老古董增伤辅助】|司马昭": {
-      "equipment": "原PVE表未单列装备推荐",
+      "equipment": "拉满",
       "wuling": [
         {
           "kind": "weapon",
@@ -56648,7 +56648,7 @@ window.SNVX_RECOMMENDATIONS = {
       }
     },
     "pve|T2【老古董增伤辅助】|莎布·尼古拉斯": {
-      "equipment": "原PVE表未单列装备推荐",
+      "equipment": "拉满",
       "wuling": [
         {
           "kind": "weapon",
@@ -56677,7 +56677,7 @@ window.SNVX_RECOMMENDATIONS = {
       }
     },
     "pve|T2【老古董增伤辅助】|司马懿": {
-      "equipment": "原PVE表未单列装备推荐",
+      "equipment": "拉满",
       "wuling": [
         {
           "kind": "weapon",
@@ -56716,7 +56716,7 @@ window.SNVX_RECOMMENDATIONS = {
       }
     },
     "pve|T2【老古董增伤辅助】|穷奇＆年": {
-      "equipment": "原PVE表未单列装备推荐",
+      "equipment": "拉满",
       "wuling": [
         {
           "kind": "weapon",
@@ -56747,7 +56747,7 @@ window.SNVX_RECOMMENDATIONS = {
       }
     },
     "pve|T2【老古董增伤辅助】|光武帝·刘秀": {
-      "equipment": "原PVE表未单列装备推荐",
+      "equipment": "拉满",
       "wuling": [],
       "star": null,
       "souls": [],
@@ -56895,8 +56895,26 @@ window.SNVX_RECOMMENDATIONS = {
             }
           ]
         }
+      ],
+      "souls": [
+        {
+          "kind": "soul",
+          "id": 100000025,
+          "name": "八转天网蛊"
+        },
+        {
+          "kind": "soul",
+          "id": 100000023,
+          "name": "七转坚持蛊"
+        }
       ]
     }
+  },
+  "powerConversionSoul": {
+    "kind": "soul",
+    "id": 25,
+    "name": "魏武英魂",
+    "context": "主属性转血威能：5星及以上"
   }
 };
 
