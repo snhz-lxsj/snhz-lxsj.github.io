@@ -56915,6 +56915,33 @@ window.SNVX_RECOMMENDATIONS = {
     "id": 25,
     "name": "魏武英魂",
     "context": "主属性转血威能：5星及以上"
+  },
+  "fourthSlotDefaults": {
+    "support": {
+      "slot": "第四槽",
+      "options": [
+        {
+          "kind": "talent",
+          "id": "10530",
+          "name": "神空"
+        },
+        {
+          "kind": "talent",
+          "id": "10540",
+          "name": "万里江河"
+        }
+      ]
+    },
+    "output": {
+      "slot": "第四槽",
+      "options": [
+        {
+          "kind": "talent",
+          "id": "10500",
+          "name": "穿石"
+        }
+      ]
+    }
   }
 };
 

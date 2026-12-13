@@ -5448,13 +5448,13 @@ window.SNVX_BOARD_LAYOUT = {"schema":1,"modes":{"pvp":{"size":60,"rows":["冠位
     const quality = profile?.quality ||
       window.SNVX_CATALOG?.categories.hero.find((entry) => String(entry.id) === String(hero.heroId))
         ?.tags[0];
+    const column = window.SNVX_BOARD?.config(kind)?.points[ctx.key]?.column ||
+      window.SNVX_BOARD?.columnFor(kind, hero, ctx.section) ||
+      (/输出|攻击/.test(hero.role || "") ? "output" : "support");
     let recommendation = base;
     // MR／PUR按当前保存或正在调整的榜单列取推荐，普通武将沿用原表。
     if (base.customQuality && ["MR", "PUR"].includes(quality) && catalogue.customQuality) {
       const defaults = catalogue.customQuality;
-      const column = window.SNVX_BOARD?.config(kind)?.points[ctx.key]?.column ||
-        window.SNVX_BOARD?.columnFor(kind, hero, ctx.section) ||
-        (/输出|攻击/.test(hero.role || "") ? "output" : "support");
       const role = defaults[column];
       recommendation = {
         ...base,
@@ -5465,6 +5465,25 @@ window.SNVX_BOARD_LAYOUT = {"schema":1,"modes":{"pvp":{"size":60,"rows":["冠位
         talentSlots: role.talentSlots,
         customRole: column === "output" ? "输出" : "辅助",
       };
+    }
+    // 所有辅助统一第四槽；输出只补缺项，原有第四槽建议保留。
+    const fourthDefault = catalogue.fourthSlotDefaults?.[column];
+    if (fourthDefault) {
+      const slots = recommendation.talentSlots || recommendation.talents.map((talent) => ({
+        slot: talent.level ? `龙魂${talent.level}级槽` : "补充天赋", options: [talent],
+      }));
+      const isFourth = (slot) => /第(?:四|4)槽/.test(slot.slot || "") ||
+        slot.options?.some((talent) => window.SNVX_CATALOG?.categories.talent.some(
+          (entry) => String(entry.id) === String(talent.id) && entry.tags?.includes("第四槽天赋"),
+        ));
+      if (column === "support" || !slots.some((slot) => isFourth(slot) && slot.options?.length)) {
+        recommendation = {
+          ...recommendation,
+          talentSlots: [...slots.filter((slot) => !isFourth(slot)), {
+            ...fourthDefault, options: fourthDefault.options.map((talent) => ({ ...talent })),
+          }],
+        };
+      }
     }
     // 与节奏榜的“血／主属性转血”角标使用同一判断，追加而不覆盖打架英魂。
     const conversionSoul = catalogue.powerConversionSoul;
