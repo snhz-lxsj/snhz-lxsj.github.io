@@ -47841,7 +47841,21 @@ window.SNVX_CATALOG = {
           "英魂套装"
         ],
         "subtitle": "84个品质／星级／部位模板",
-        "sort": 1
+        "sort": 1,
+        "resonance": {
+          "configured": false,
+          "minStars": 5,
+          "requiredParts": [
+            "风",
+            "林",
+            "火",
+            "山"
+          ],
+          "sameHero": true,
+          "sameSet": true,
+          "skills": [],
+          "note": "当前配置未设置这套英魂的五星共鸣技能。"
+        }
       },
       {
         "id": 2,
@@ -47851,7 +47865,21 @@ window.SNVX_CATALOG = {
           "英魂套装"
         ],
         "subtitle": "168个品质／星级／部位模板",
-        "sort": 2
+        "sort": 2,
+        "resonance": {
+          "configured": false,
+          "minStars": 5,
+          "requiredParts": [
+            "风",
+            "林",
+            "火",
+            "山"
+          ],
+          "sameHero": true,
+          "sameSet": true,
+          "skills": [],
+          "note": "当前配置未设置这套英魂的五星共鸣技能。"
+        }
       },
       {
         "id": 3,
@@ -47861,7 +47889,21 @@ window.SNVX_CATALOG = {
           "英魂套装"
         ],
         "subtitle": "168个品质／星级／部位模板",
-        "sort": 3
+        "sort": 3,
+        "resonance": {
+          "configured": false,
+          "minStars": 5,
+          "requiredParts": [
+            "风",
+            "林",
+            "火",
+            "山"
+          ],
+          "sameHero": true,
+          "sameSet": true,
+          "skills": [],
+          "note": "当前配置未设置这套英魂的五星共鸣技能。"
+        }
       },
       {
         "id": 4,
@@ -47871,7 +47913,21 @@ window.SNVX_CATALOG = {
           "英魂套装"
         ],
         "subtitle": "144个品质／星级／部位模板",
-        "sort": 4
+        "sort": 4,
+        "resonance": {
+          "configured": false,
+          "minStars": 5,
+          "requiredParts": [
+            "风",
+            "林",
+            "火",
+            "山"
+          ],
+          "sameHero": true,
+          "sameSet": true,
+          "skills": [],
+          "note": "当前配置未设置这套英魂的五星共鸣技能。"
+        }
       },
       {
         "id": 5,
@@ -47881,7 +47937,21 @@ window.SNVX_CATALOG = {
           "英魂套装"
         ],
         "subtitle": "56个品质／星级／部位模板",
-        "sort": 5
+        "sort": 5,
+        "resonance": {
+          "configured": false,
+          "minStars": 5,
+          "requiredParts": [
+            "风",
+            "林",
+            "火",
+            "山"
+          ],
+          "sameHero": true,
+          "sameSet": true,
+          "skills": [],
+          "note": "当前配置未设置这套英魂的五星共鸣技能。"
+        }
       },
       {
         "id": 6,
@@ -47891,7 +47961,21 @@ window.SNVX_CATALOG = {
           "英魂套装"
         ],
         "subtitle": "84个品质／星级／部位模板",
-        "sort": 6
+        "sort": 6,
+        "resonance": {
+          "configured": false,
+          "minStars": 5,
+          "requiredParts": [
+            "风",
+            "林",
+            "火",
+            "山"
+          ],
+          "sameHero": true,
+          "sameSet": true,
+          "skills": [],
+          "note": "当前配置未设置这套英魂的五星共鸣技能。"
+        }
       },
       {
         "id": 7,
@@ -47901,7 +47985,21 @@ window.SNVX_CATALOG = {
           "英魂套装"
         ],
         "subtitle": "168个品质／星级／部位模板",
-        "sort": 7
+        "sort": 7,
+        "resonance": {
+          "configured": false,
+          "minStars": 5,
+          "requiredParts": [
+            "风",
+            "林",
+            "火",
+            "山"
+          ],
+          "sameHero": true,
+          "sameSet": true,
+          "skills": [],
+          "note": "当前配置未设置这套英魂的五星共鸣技能。"
+        }
       },
       {
         "id": 8,
@@ -47911,7 +48009,21 @@ window.SNVX_CATALOG = {
           "英魂套装"
         ],
         "subtitle": "56个品质／星级／部位模板",
-        "sort": 8
+        "sort": 8,
+        "resonance": {
+          "configured": false,
+          "minStars": 5,
+          "requiredParts": [
+            "风",
+            "林",
+            "火",
+            "山"
+          ],
+          "sameHero": true,
+          "sameSet": true,
+          "skills": [],
+          "note": "当前配置未设置这套英魂的五星共鸣技能。"
+        }
       },
       {
         "id": 9,
@@ -47921,7 +48033,21 @@ window.SNVX_CATALOG = {
           "英魂套装"
         ],
         "subtitle": "84个品质／星级／部位模板",
-        "sort": 9
+        "sort": 9,
+        "resonance": {
+          "configured": false,
+          "minStars": 5,
+          "requiredParts": [
+            "风",
+            "林",
+            "火",
+            "山"
+          ],
+          "sameHero": true,
+          "sameSet": true,
+          "skills": [],
+          "note": "当前配置未设置这套英魂的五星共鸣技能。"
+        }
       },
       {
         "id": 10,
@@ -47931,7 +48057,21 @@ window.SNVX_CATALOG = {
           "英魂套装"
         ],
         "subtitle": "56个品质／星级／部位模板",
-        "sort": 10
+        "sort": 10,
+        "resonance": {
+          "configured": false,
+          "minStars": 5,
+          "requiredParts": [
+            "风",
+            "林",
+            "火",
+            "山"
+          ],
+          "sameHero": true,
+          "sameSet": true,
+          "skills": [],
+          "note": "当前配置未设置这套英魂的五星共鸣技能。"
+        }
       },
       {
         "id": 11,
@@ -47941,7 +48081,21 @@ window.SNVX_CATALOG = {
           "英魂套装"
         ],
         "subtitle": "56个品质／星级／部位模板",
-        "sort": 11
+        "sort": 11,
+        "resonance": {
+          "configured": false,
+          "minStars": 5,
+          "requiredParts": [
+            "风",
+            "林",
+            "火",
+            "山"
+          ],
+          "sameHero": true,
+          "sameSet": true,
+          "skills": [],
+          "note": "当前配置未设置这套英魂的五星共鸣技能。"
+        }
       },
       {
         "id": 12,
@@ -47951,7 +48105,21 @@ window.SNVX_CATALOG = {
           "英魂套装"
         ],
         "subtitle": "56个品质／星级／部位模板",
-        "sort": 12
+        "sort": 12,
+        "resonance": {
+          "configured": false,
+          "minStars": 5,
+          "requiredParts": [
+            "风",
+            "林",
+            "火",
+            "山"
+          ],
+          "sameHero": true,
+          "sameSet": true,
+          "skills": [],
+          "note": "当前配置未设置这套英魂的五星共鸣技能。"
+        }
       },
       {
         "id": 13,
@@ -47961,7 +48129,21 @@ window.SNVX_CATALOG = {
           "英魂套装"
         ],
         "subtitle": "28个品质／星级／部位模板",
-        "sort": 13
+        "sort": 13,
+        "resonance": {
+          "configured": false,
+          "minStars": 5,
+          "requiredParts": [
+            "风",
+            "林",
+            "火",
+            "山"
+          ],
+          "sameHero": true,
+          "sameSet": true,
+          "skills": [],
+          "note": "当前配置未设置这套英魂的五星共鸣技能。"
+        }
       },
       {
         "id": 14,
@@ -47971,7 +48153,21 @@ window.SNVX_CATALOG = {
           "英魂套装"
         ],
         "subtitle": "28个品质／星级／部位模板",
-        "sort": 14
+        "sort": 14,
+        "resonance": {
+          "configured": false,
+          "minStars": 5,
+          "requiredParts": [
+            "风",
+            "林",
+            "火",
+            "山"
+          ],
+          "sameHero": true,
+          "sameSet": true,
+          "skills": [],
+          "note": "当前配置未设置这套英魂的五星共鸣技能。"
+        }
       },
       {
         "id": 15,
@@ -47981,7 +48177,28 @@ window.SNVX_CATALOG = {
           "英魂套装"
         ],
         "subtitle": "28个品质／星级／部位模板",
-        "sort": 15
+        "sort": 15,
+        "resonance": {
+          "configured": true,
+          "minStars": 5,
+          "requiredParts": [
+            "风",
+            "林",
+            "火",
+            "山"
+          ],
+          "sameHero": true,
+          "sameSet": true,
+          "skills": [
+            {
+              "id": 10726,
+              "label": "五星套装共鸣",
+              "name": "驱策万里",
+              "desc": "命中率提升30%、防御穿透提升30%、伤害减免忽视提升5%。\n发动主动技能时，伤害提升60%（持续到行动结束，每场战斗仅触发1次）。\n己方武将（仅限启动剽姚英魂的武将）每发动1次主动技能，己方武将（仅限启动剽姚英魂绝·共鸣效果的武将，包括武将自身）伤害便提升15%（最多提升60%），持续到行动结束。"
+            }
+          ],
+          "activation": "同一武将同时装备同一套英魂的风、林、火、山四个部位，且每件均达到5星及以上。"
+        }
       },
       {
         "id": 16,
@@ -47991,7 +48208,28 @@ window.SNVX_CATALOG = {
           "英魂套装"
         ],
         "subtitle": "28个品质／星级／部位模板",
-        "sort": 16
+        "sort": 16,
+        "resonance": {
+          "configured": true,
+          "minStars": 5,
+          "requiredParts": [
+            "风",
+            "林",
+            "火",
+            "山"
+          ],
+          "sameHero": true,
+          "sameSet": true,
+          "skills": [
+            {
+              "id": 10736,
+              "label": "五星套装共鸣",
+              "name": "龙吟",
+              "desc": "每发动1次主动技能，力量值提升3%（最大提升至30%），敏捷值提升3%（最大提升至30%），智力值提升3%（最大提升至30%），持续到战斗结束或者自身被重伤。敌方行动时，如果自身已经触发5次提升（被重伤後需要重新计数），力量值、敏捷值、智力值的额外提升30%，持续到敌方行动结束。"
+            }
+          ],
+          "activation": "同一武将同时装备同一套英魂的风、林、火、山四个部位，且每件均达到5星及以上。"
+        }
       },
       {
         "id": 17,
@@ -48001,7 +48239,28 @@ window.SNVX_CATALOG = {
           "英魂套装"
         ],
         "subtitle": "28个品质／星级／部位模板",
-        "sort": 17
+        "sort": 17,
+        "resonance": {
+          "configured": true,
+          "minStars": 5,
+          "requiredParts": [
+            "风",
+            "林",
+            "火",
+            "山"
+          ],
+          "sameHero": true,
+          "sameSet": true,
+          "skills": [
+            {
+              "id": 10746,
+              "label": "五星套装共鸣",
+              "name": "虎啸",
+              "desc": "如果触发「如虎添翼」的伤害免疫效果，则伤害提升20%（最多提升100%，持续到发动主动技能或者普通攻击後），抗性穿透提升5%（最多提升100%，持续到战斗结束或者被重伤）。"
+            }
+          ],
+          "activation": "同一武将同时装备同一套英魂的风、林、火、山四个部位，且每件均达到5星及以上。"
+        }
       },
       {
         "id": 18,
@@ -48011,7 +48270,28 @@ window.SNVX_CATALOG = {
           "英魂套装"
         ],
         "subtitle": "28个品质／星级／部位模板",
-        "sort": 18
+        "sort": 18,
+        "resonance": {
+          "configured": true,
+          "minStars": 5,
+          "requiredParts": [
+            "风",
+            "林",
+            "火",
+            "山"
+          ],
+          "sameHero": true,
+          "sameSet": true,
+          "skills": [
+            {
+              "id": 10756,
+              "label": "五星套装共鸣",
+              "name": "举翰远翔",
+              "desc": "如果行动结束时，自身没有发动主动技能，则追加发动1次「第1个主动技能」（每场战斗最多触发1次）。\n每个行动期间，自身获得强化效果和不良状态後，属性提升的触发次数提升至12次，并且属性提升效果会同时对1个己方（优先选择攻击力最高的己方）生效。"
+            }
+          ],
+          "activation": "同一武将同时装备同一套英魂的风、林、火、山四个部位，且每件均达到5星及以上。"
+        }
       },
       {
         "id": 19,
@@ -48021,7 +48301,28 @@ window.SNVX_CATALOG = {
           "英魂套装"
         ],
         "subtitle": "28个品质／星级／部位模板",
-        "sort": 19
+        "sort": 19,
+        "resonance": {
+          "configured": true,
+          "minStars": 5,
+          "requiredParts": [
+            "风",
+            "林",
+            "火",
+            "山"
+          ],
+          "sameHero": true,
+          "sameSet": true,
+          "skills": [
+            {
+              "id": 10766,
+              "label": "五星套装共鸣",
+              "name": "疾风劲草",
+              "desc": "会心一击率提升40%、物理伤害减免忽视提升5%、法术伤害减免忽视提升5%。\n自身每失去一个强化效果，抗性穿透便提升20%（最高提升至100%），持续到自身行动後。\n如果重伤任意敌方，则全体启动铜马的己方武将免疫1次伤害（最多叠加至3次）。"
+            }
+          ],
+          "activation": "同一武将同时装备同一套英魂的风、林、火、山四个部位，且每件均达到5星及以上。"
+        }
       },
       {
         "id": 20,
@@ -48031,7 +48332,28 @@ window.SNVX_CATALOG = {
           "英魂套装"
         ],
         "subtitle": "28个品质／星级／部位模板",
-        "sort": 20
+        "sort": 20,
+        "resonance": {
+          "configured": true,
+          "minStars": 5,
+          "requiredParts": [
+            "风",
+            "林",
+            "火",
+            "山"
+          ],
+          "sameHero": true,
+          "sameSet": true,
+          "skills": [
+            {
+              "id": 10776,
+              "label": "五星套装共鸣",
+              "name": "有死无生",
+              "desc": "每次行动时，选择本场战斗中造成的单次伤害最高的1个敌方（最高伤害记录效果仅会在有全新英魂的武将在场时触发，触发的武将被重伤後会重置记录），20%-100%概率使目标进入「无心」状态（无视不良状态耐性，每次成功触发後，触发机率降低20%，最大降低至20%，持续99回合）。\n「无心」:攻击力降低50%。造成伤害时，使自身失去当前的伤害提升、物理伤害提升、法术伤害提升三种效果，持续到行动後。使携带「无心英魂」的敌方获得自身失去的伤害提升、物理伤害提升、法术伤害提升三种效果，持续到目标武将行动後。效果最大触发1次。每次行动後，「无心」持续回合减少99。不可清除，不可复制，不可偷取。"
+            }
+          ],
+          "activation": "同一武将同时装备同一套英魂的风、林、火、山四个部位，且每件均达到5星及以上。"
+        }
       },
       {
         "id": 21,
@@ -48041,7 +48363,28 @@ window.SNVX_CATALOG = {
           "英魂套装"
         ],
         "subtitle": "28个品质／星级／部位模板",
-        "sort": 21
+        "sort": 21,
+        "resonance": {
+          "configured": true,
+          "minStars": 5,
+          "requiredParts": [
+            "风",
+            "林",
+            "火",
+            "山"
+          ],
+          "sameHero": true,
+          "sameSet": true,
+          "skills": [
+            {
+              "id": 10786,
+              "label": "五星套装共鸣",
+              "name": "悟天地道",
+              "desc": "无视受到力量武将的伤害减免+20%，无视受到敏捷武将的伤害减免+20%，无视受到智力武将的伤害减免+20%。\n行动结束时，如果当前回合大於等於4，追加发动1次「第2个主动技能」（每场战斗最大触发1次）。"
+            }
+          ],
+          "activation": "同一武将同时装备同一套英魂的风、林、火、山四个部位，且每件均达到5星及以上。"
+        }
       },
       {
         "id": 22,
@@ -48051,7 +48394,28 @@ window.SNVX_CATALOG = {
           "英魂套装"
         ],
         "subtitle": "28个品质／星级／部位模板",
-        "sort": 22
+        "sort": 22,
+        "resonance": {
+          "configured": true,
+          "minStars": 5,
+          "requiredParts": [
+            "风",
+            "林",
+            "火",
+            "山"
+          ],
+          "sameHero": true,
+          "sameSet": true,
+          "skills": [
+            {
+              "id": 10796,
+              "label": "五星套装共鸣",
+              "name": "翱翔长空",
+              "desc": "忽视伤害反弹+100%，闪避率+100%。\n自身行动後，如果自身生命值大於50%，免疫「怠惰」状态，持续1回合。\n任意敌方武将进入樱释状态时，回复20%的生命值。如果累计回复6次生命值，使自身闪避率+800%（持续到自身行动时，最大触发1次。自身行动後，如果自身处於樱释状态，可以重置触发次数）。"
+            }
+          ],
+          "activation": "同一武将同时装备同一套英魂的风、林、火、山四个部位，且每件均达到5星及以上。"
+        }
       },
       {
         "id": 23,
@@ -48061,7 +48425,28 @@ window.SNVX_CATALOG = {
           "英魂套装"
         ],
         "subtitle": "28个品质／星级／部位模板",
-        "sort": 23
+        "sort": 23,
+        "resonance": {
+          "configured": true,
+          "minStars": 5,
+          "requiredParts": [
+            "风",
+            "林",
+            "火",
+            "山"
+          ],
+          "sameHero": true,
+          "sameSet": true,
+          "skills": [
+            {
+              "id": 10806,
+              "label": "五星套装共鸣",
+              "name": "龙骑破阵",
+              "desc": "抗性穿透+30%，受到力量武将的伤害-30%，受到敏捷武将的伤害-30%。\n如果自身处於樱释状态，使自身免疫「禁疗」状态。\n登场时，分别选择生命值上限最高、攻击力最高、防御力最高、物理抗性最高、法术抗性最高的己方（可以选择同一个目标），使目标的伤害+10%，不良状态耐性+100%，持续2回合。第5回合和第9回合，如果任意己方武将行动时，装备定鼎英魂武将的生命值＞50%，会再次触发效果（每回合仅触发1次）。"
+            }
+          ],
+          "activation": "同一武将同时装备同一套英魂的风、林、火、山四个部位，且每件均达到5星及以上。"
+        }
       },
       {
         "id": 24,
@@ -48071,7 +48456,28 @@ window.SNVX_CATALOG = {
           "英魂套装"
         ],
         "subtitle": "28个品质／星级／部位模板",
-        "sort": 24
+        "sort": 24,
+        "resonance": {
+          "configured": true,
+          "minStars": 5,
+          "requiredParts": [
+            "风",
+            "林",
+            "火",
+            "山"
+          ],
+          "sameHero": true,
+          "sameSet": true,
+          "skills": [
+            {
+              "id": 10816,
+              "label": "五星套装共鸣",
+              "name": "戍边勤王",
+              "desc": "攻击力+50%，防御穿透+30%，不良状态耐性+200%。\n获得强化效果後，如果自身强化效果数量≥5个，免疫「困局」状态（持续到自身行动後）。\n每个己方武将进入战场後，如果4回合内没有进入重伤状态，启动神策英魂共鸣效果「戍边勤王」的己方武将物理伤害和法术伤害+20%（持续到战斗结束或者自身被重伤，每个己方武将仅触发1次）。"
+            }
+          ],
+          "activation": "同一武将同时装备同一套英魂的风、林、火、山四个部位，且每件均达到5星及以上。"
+        }
       },
       {
         "id": 25,
@@ -48081,7 +48487,28 @@ window.SNVX_CATALOG = {
           "英魂套装"
         ],
         "subtitle": "28个品质／星级／部位模板",
-        "sort": 25
+        "sort": 25,
+        "resonance": {
+          "configured": true,
+          "minStars": 5,
+          "requiredParts": [
+            "风",
+            "林",
+            "火",
+            "山"
+          ],
+          "sameHero": true,
+          "sameSet": true,
+          "skills": [
+            {
+              "id": 10826,
+              "label": "五星套装共鸣",
+              "name": "百里强袭",
+              "desc": "伤害+100%，力量值+40%，敏捷值+40%，智力值+40%。\n每次造成伤害时，30%概率无视敌方「单次承受伤害上限类效果」（如果自身处於「以治为胜」状态，触发概率额外提升30%）。\n每次造成伤害时，15%概率无视敌方「免疫伤害」（如果自身处於「以治为胜」状态，触发概率额外提升15%）。"
+            }
+          ],
+          "activation": "同一武将同时装备同一套英魂的风、林、火、山四个部位，且每件均达到5星及以上。"
+        }
       },
       {
         "id": 100000015,
@@ -48091,7 +48518,21 @@ window.SNVX_CATALOG = {
           "英魂套装"
         ],
         "subtitle": "12个品质／星级／部位模板",
-        "sort": 100000015
+        "sort": 100000015,
+        "resonance": {
+          "configured": false,
+          "minStars": 5,
+          "requiredParts": [
+            "风",
+            "林",
+            "火",
+            "山"
+          ],
+          "sameHero": true,
+          "sameSet": true,
+          "skills": [],
+          "note": "当前配置未设置这套英魂的五星共鸣技能。"
+        }
       },
       {
         "id": 100000016,
@@ -48101,7 +48542,21 @@ window.SNVX_CATALOG = {
           "英魂套装"
         ],
         "subtitle": "12个品质／星级／部位模板",
-        "sort": 100000016
+        "sort": 100000016,
+        "resonance": {
+          "configured": false,
+          "minStars": 5,
+          "requiredParts": [
+            "风",
+            "林",
+            "火",
+            "山"
+          ],
+          "sameHero": true,
+          "sameSet": true,
+          "skills": [],
+          "note": "当前配置未设置这套英魂的五星共鸣技能。"
+        }
       },
       {
         "id": 100000017,
@@ -48111,7 +48566,21 @@ window.SNVX_CATALOG = {
           "英魂套装"
         ],
         "subtitle": "12个品质／星级／部位模板",
-        "sort": 100000017
+        "sort": 100000017,
+        "resonance": {
+          "configured": false,
+          "minStars": 5,
+          "requiredParts": [
+            "风",
+            "林",
+            "火",
+            "山"
+          ],
+          "sameHero": true,
+          "sameSet": true,
+          "skills": [],
+          "note": "当前配置未设置这套英魂的五星共鸣技能。"
+        }
       },
       {
         "id": 100000018,
@@ -48121,7 +48590,21 @@ window.SNVX_CATALOG = {
           "英魂套装"
         ],
         "subtitle": "12个品质／星级／部位模板",
-        "sort": 100000018
+        "sort": 100000018,
+        "resonance": {
+          "configured": false,
+          "minStars": 5,
+          "requiredParts": [
+            "风",
+            "林",
+            "火",
+            "山"
+          ],
+          "sameHero": true,
+          "sameSet": true,
+          "skills": [],
+          "note": "当前配置未设置这套英魂的五星共鸣技能。"
+        }
       },
       {
         "id": 100000019,
@@ -48131,7 +48614,21 @@ window.SNVX_CATALOG = {
           "英魂套装"
         ],
         "subtitle": "12个品质／星级／部位模板",
-        "sort": 100000019
+        "sort": 100000019,
+        "resonance": {
+          "configured": false,
+          "minStars": 5,
+          "requiredParts": [
+            "风",
+            "林",
+            "火",
+            "山"
+          ],
+          "sameHero": true,
+          "sameSet": true,
+          "skills": [],
+          "note": "当前配置未设置这套英魂的五星共鸣技能。"
+        }
       },
       {
         "id": 100000020,
@@ -48141,7 +48638,21 @@ window.SNVX_CATALOG = {
           "英魂套装"
         ],
         "subtitle": "12个品质／星级／部位模板",
-        "sort": 100000020
+        "sort": 100000020,
+        "resonance": {
+          "configured": false,
+          "minStars": 5,
+          "requiredParts": [
+            "风",
+            "林",
+            "火",
+            "山"
+          ],
+          "sameHero": true,
+          "sameSet": true,
+          "skills": [],
+          "note": "当前配置未设置这套英魂的五星共鸣技能。"
+        }
       },
       {
         "id": 100000021,
@@ -48151,7 +48662,21 @@ window.SNVX_CATALOG = {
           "英魂套装"
         ],
         "subtitle": "12个品质／星级／部位模板",
-        "sort": 100000021
+        "sort": 100000021,
+        "resonance": {
+          "configured": false,
+          "minStars": 5,
+          "requiredParts": [
+            "风",
+            "林",
+            "火",
+            "山"
+          ],
+          "sameHero": true,
+          "sameSet": true,
+          "skills": [],
+          "note": "当前配置未设置这套英魂的五星共鸣技能。"
+        }
       },
       {
         "id": 100000022,
@@ -48161,7 +48686,21 @@ window.SNVX_CATALOG = {
           "英魂套装"
         ],
         "subtitle": "12个品质／星级／部位模板",
-        "sort": 100000022
+        "sort": 100000022,
+        "resonance": {
+          "configured": false,
+          "minStars": 5,
+          "requiredParts": [
+            "风",
+            "林",
+            "火",
+            "山"
+          ],
+          "sameHero": true,
+          "sameSet": true,
+          "skills": [],
+          "note": "当前配置未设置这套英魂的五星共鸣技能。"
+        }
       },
       {
         "id": 100000023,
@@ -48171,7 +48710,21 @@ window.SNVX_CATALOG = {
           "英魂套装"
         ],
         "subtitle": "12个品质／星级／部位模板",
-        "sort": 100000023
+        "sort": 100000023,
+        "resonance": {
+          "configured": false,
+          "minStars": 5,
+          "requiredParts": [
+            "风",
+            "林",
+            "火",
+            "山"
+          ],
+          "sameHero": true,
+          "sameSet": true,
+          "skills": [],
+          "note": "当前配置未设置这套英魂的五星共鸣技能。"
+        }
       },
       {
         "id": 100000024,
@@ -48181,7 +48734,21 @@ window.SNVX_CATALOG = {
           "英魂套装"
         ],
         "subtitle": "12个品质／星级／部位模板",
-        "sort": 100000024
+        "sort": 100000024,
+        "resonance": {
+          "configured": false,
+          "minStars": 5,
+          "requiredParts": [
+            "风",
+            "林",
+            "火",
+            "山"
+          ],
+          "sameHero": true,
+          "sameSet": true,
+          "skills": [],
+          "note": "当前配置未设置这套英魂的五星共鸣技能。"
+        }
       },
       {
         "id": 100000025,
@@ -48191,7 +48758,21 @@ window.SNVX_CATALOG = {
           "英魂套装"
         ],
         "subtitle": "12个品质／星级／部位模板",
-        "sort": 100000025
+        "sort": 100000025,
+        "resonance": {
+          "configured": false,
+          "minStars": 5,
+          "requiredParts": [
+            "风",
+            "林",
+            "火",
+            "山"
+          ],
+          "sameHero": true,
+          "sameSet": true,
+          "skills": [],
+          "note": "当前配置未设置这套英魂的五星共鸣技能。"
+        }
       }
     ],
     "talent": [

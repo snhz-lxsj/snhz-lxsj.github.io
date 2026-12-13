@@ -7117,10 +7117,17 @@ window.SNVX_BOARD_LAYOUT = {"schema":1,"modes":{"pvp":{"size":60,"rows":["冠位
   }
   function render(p, category) {
     const catalogIcon = (src, cls, alt) => profileIcon(src, cls, alt, category);
+    // 目录随页面版本更新；即使接口仍缓存旧资料，也能展示最新的共鸣补充。
+    const resonance = category === "soul" ?
+      window.SNVX_CATALOG?.categories.soul.find((entry) => String(entry.id) === String(p.id))?.resonance || p.resonance : null;
+    const resonanceHTML = resonance ? `<section class="catalog-variant-panel soul-resonance-panel"><h2>五星套装共鸣技能</h2>
+      <p>${esc(resonance.configured ? "激活条件：" + resonance.activation : resonance.note)}</p>
+      ${(resonance.skills || []).map(skillHTML).join("")}</section>` : "";
     return `<div class="encyclopedia-detail-heading">${catalogIcon(p.icon, "encyclopedia-detail-icon", p.name)}<div><span class="detail-kicker">${labels[category]}</span><h1>${esc(p.name)}</h1><p>ID ${esc(p.id)} · ${esc(p.tags.join(" / "))}</p></div></div>
       <dl class="encyclopedia-facts">${(p.facts || []).map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v || "—")}</dd></div>`).join("")}</dl>
       ${p.calculation ? `<p class="catalog-calculation">${esc(p.calculation)}</p>` : ""}
       ${p.statModel ? `<section class="catalog-calculator"><h2>星级／强化属性预览</h2><div><label>星级 <select id="mountStar">${p.statModel.stars.map((s) => `<option value="${s.star}">${s.star}星</option>`).join("")}</select></label><label>强化等级 <select id="mountLevel">${p.statModel.levels.map((s) => `<option value="${s.level}">${s.level}级</option>`).join("")}</select></label></div><ul id="mountStats"></ul><small>仅计算基础、星级和强化，不含突破与记忆。</small></section>` : ""}
+      ${resonanceHTML}
       ${p.variants ? `<section class="catalog-variant-panel"><h2>品质／星级／部位</h2><label>选择模板<select id="soulVariant">${p.variants.map((v, i) => `<option value="${i}">${esc(v.name)} · ID ${v.id}</option>`).join("")}</select></label><ul id="soulVariantDetails"></ul></section>` : ""}
       <div class="catalog-sections">${p.sections
         .filter((s) => s.lines?.some(Boolean) || s.skills?.length)
