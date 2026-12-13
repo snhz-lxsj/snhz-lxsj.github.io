@@ -7976,5 +7976,40 @@ window.SNVX_RECOMMENDATIONS = {
         }
       ]
     }
-  }
+  },
+  "supportTalentDefaults": [
+    {
+      "level": 15,
+      "slot": "龙魂15级槽",
+      "options": [
+        {
+          "kind": "talent",
+          "id": "9240",
+          "name": "不落要塞"
+        }
+      ]
+    },
+    {
+      "level": 30,
+      "slot": "龙魂30级槽",
+      "options": [
+        {
+          "kind": "talent",
+          "id": "8260",
+          "name": "英魂适应性"
+        }
+      ]
+    },
+    {
+      "level": 45,
+      "slot": "龙魂45级槽",
+      "options": [
+        {
+          "kind": "talent",
+          "id": "9290",
+          "name": "奇佐"
+        }
+      ]
+    }
+  ]
 };

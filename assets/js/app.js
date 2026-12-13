@@ -538,6 +538,25 @@
         };
       }
     }
+    // 辅助只补缺失或空白的前三槽；原有明确建议（包括装备适应性）不替换。
+    if (column === "support" && catalogue.supportTalentDefaults) {
+      const slots = [...recommendation.talentSlots];
+      const slotLevel = (slot) => slot.level ||
+        Number((slot.slot || "").match(/(15|30|45)级/)?.[1]) ||
+        ({ "第一槽": 15, "第二槽": 30, "第三槽": 45 }[(slot.slot || "").slice(0, 3)]) ||
+        slot.options?.find((talent) => [15, 30, 45].includes(talent.level))?.level;
+      for (const fallback of catalogue.supportTalentDefaults) {
+        const index = slots.findIndex((slot) => slotLevel(slot) === fallback.level);
+        if (index >= 0 && slots[index].options?.length) continue;
+        const filled = { ...fallback, options: fallback.options.map((talent) => ({ ...talent })) };
+        if (index >= 0) slots[index] = { ...filled, slot: slots[index].slot || filled.slot };
+        else {
+          const next = slots.findIndex((slot) => (slotLevel(slot) || 99) > fallback.level);
+          slots.splice(next < 0 ? slots.length : next, 0, filled);
+        }
+      }
+      recommendation = { ...recommendation, talentSlots: slots };
+    }
     // 与节奏榜的“血／主属性转血”角标使用同一判断，追加而不覆盖打架英魂。
     const conversionSoul = catalogue.powerConversionSoul;
     if (conversionSoul && profile?.abilities?.conversions?.some((item) => item.key === "hp")) {
