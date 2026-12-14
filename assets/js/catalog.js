@@ -10,7 +10,7 @@
   const descriptions = {
     hero: "收录全部已投放武将，按品质、阵营筛选，查询基础成长、普通技能、命轮、樱花、威能、情章与同心技能。",
     mount: "查询超凡者的完整星级技能、基础属性、强化成长、突破与记忆节点。搭配建议在攻略栏目。",
-    soul: "按英魂套装归类，查看套装技能及不同品质、星级、部位的属性模板。",
+    soul: "按英魂套装归类，查看套装技能及不同品质、星级、部位的属性。",
     talent: "查询龙魂天赋的技能变体及解锁等级，包含穿石、神空、大巧不工、生死彼岸、万里江河。",
   };
   // 英魂图标加圆形遮边框，统一收齐原图边缘；原始图片保留。
@@ -33,7 +33,7 @@
   const $ = (s) => document.querySelector(s);
   $("#content").innerHTML = `
     <section class="page-hero catalog-page-hero" data-mark="鉴">
-      <div class="eyebrow">图鉴 · 配置资料</div><h1 class="hero-title">${labels[category]}</h1>
+      <div class="eyebrow">图鉴 · 资料查询</div><h1 class="hero-title">${labels[category]}</h1>
       <p class="hero-desc">${descriptions[category]}</p>
     </section>
     <nav class="catalog-category-nav" aria-label="图鉴分类">
@@ -52,13 +52,13 @@
     </nav>
     <div class="catalog-controls">
       <label class="search-box"><span class="s-icon">⌕</span><input type="search" id="catalogSearch" placeholder="搜索名称 / ID / 品质 / 阵营…" aria-label="搜索图鉴" value="${esc(query)}" autocomplete="off"><button class="s-clear" type="button" id="catalogClear" aria-label="清空图鉴搜索">×</button></label>
-      ${tags.length ? `<label class="catalog-select">${category === "hero" ? "品质" : "类型"}<select id="catalogTag"><option value="all">全部</option>${tags.map((t) => `<option value="${t}" ${tag === t ? "selected" : ""}>${t}${["MR", "PUR"].includes(t) ? "（玩家定制）" : ""}</option>`).join("")}</select></label>` : ""}
+      ${tags.length ? `<label class="catalog-select">${category === "hero" ? "品质" : "类型"}<select id="catalogTag"><option value="all">全部</option>${tags.map((t) => `<option value="${t}" ${tag === t ? "selected" : ""}>${t === "未命名配置" ? "未命名天赋" : t}${["MR", "PUR"].includes(t) ? "（玩家定制）" : ""}</option>`).join("")}</select></label>` : ""}
       ${category === "hero" ? `<label class="catalog-select">排序<select id="catalogSort"><option value="quality">品质优先</option><option value="latest">图鉴顺序 · 最新在前</option><option value="name">名称</option></select></label>` : ""}
     </div>
     <div class="catalog-result-line"><p id="catalogCount" role="status" aria-live="polite"></p><span>点击条目查详细资料</span></div>
     <div class="encyclopedia-grid" id="catalogGrid"></div>
     <div class="catalog-pagination" id="catalogPagination" aria-label="图鉴分页"></div>
-    <p class="catalog-source-note">资料按当前融合配置整理。武将与超凡者只收录已投放条目；英魂及天赋保留历史／未命名配置并注明。技能说明不等同于逐项战斗实测结论。</p>`;
+    <p class="catalog-source-note">武将和超凡者只收录已推出的角色。部分早期英魂和天赋目前可能无法获得。技能效果以实战为准。</p>`;
   const filtered = () => {
     const tokens = normalize(query).split(/\s+/).filter(Boolean);
     let result = entries.filter(
@@ -92,7 +92,7 @@
           (
             e,
           ) => `<button class="encyclopedia-card" type="button" data-catalog-id="${esc(e.id)}" aria-label="查看${esc(e.name)}的资料">
-      ${catalogIcon(e.icon, "encyclopedia-icon", e.name)}<span class="encyclopedia-body"><strong>${esc(e.name)}</strong><span class="encyclopedia-tags">${e.tags.map((t) => `<small>${esc(t)}</small>`).join("")}</span><span class="encyclopedia-subtitle">${esc(e.subtitle)}</span></span><span class="encyclopedia-arrow" aria-hidden="true">›</span></button>`,
+      ${catalogIcon(e.icon, "encyclopedia-icon", e.name)}<span class="encyclopedia-body"><strong>${esc(e.name)}</strong><span class="encyclopedia-tags">${e.tags.map((t) => `<small>${esc(t === "未命名配置" ? "未命名天赋" : t)}</small>`).join("")}</span><span class="encyclopedia-subtitle">${esc(e.subtitle.replace("部位模板", "部位组合").replace("条配置", "条记录"))}</span></span><span class="encyclopedia-arrow" aria-hidden="true">›</span></button>`,
         )
         .join("") ||
       '<div class="empty-state"><b>没有找到匹配资料</b><p>缩短关键词或切换分类试试。</p><button class="btn ghost" id="catalogReset" type="button">清除筛选</button></div>';

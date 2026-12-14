@@ -5806,3 +5806,43 @@ body[data-page="pve"] .toolbar {
 
 /* 合并头像沿用原头像尺寸和位置；留白边距防止缩放时相邻头像串色。 */
 .portrait-atlas { background-repeat: no-repeat; }
+
+
+/* 首页入口。榜单并排，攻略和图鉴分组显示。 */
+.home-entry-group .btn {
+  justify-content: center;
+  min-height: 44px;
+  padding-block: 9px;
+}
+.home-entry-group > span {
+  padding-top: 0;
+  line-height: 44px;
+}
+@media (min-width: 730px) and (max-width: 960px) {
+  .home-entry-group .btn { padding-inline: 10px; font-size: 14px; letter-spacing: 0; }
+}
+@media (max-width: 729px) {
+  .home-entry-group > div {
+    display: grid;
+    flex: 1;
+    min-width: 0;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 7px;
+  }
+  .home-entry-group .btn {
+    padding: 7px 4px;
+    letter-spacing: 0;
+    text-align: center;
+    line-height: 1.4;
+  }
+  .home-entry-group [data-entry="longmai"] { grid-column: 1 / -1; }
+  .home-entry-group[data-group="catalog"] > div {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+  .home-entry-group[data-group="catalog"] .btn { grid-column: span 2; }
+  .home-entry-group[data-group="catalog"] .btn:nth-last-child(-n+2) { grid-column: span 3; }
+}
+@media (max-width: 352px) {
+  .home-entry-group[data-group="catalog"] .btn { grid-column: span 3; }
+  .home-entry-group[data-group="catalog"] .btn:last-child { grid-column: 1 / -1; }
+}

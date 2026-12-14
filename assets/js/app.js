@@ -4,7 +4,12 @@
 
   const D = window.SNVX;
   D.weapons = window.SNVX_WEAPONS;
-  const page = document.body.dataset.page || "index";
+  const powerGuide = document.body.dataset.page === "index" && new URLSearchParams(location.search).get("guide") === "power";
+  const page = powerGuide ? "power" : document.body.dataset.page || "index";
+  if (powerGuide) {
+    document.body.dataset.page = page;
+    document.title = "威能转血与命轮速查 | 少女回战攻略站";
+  }
   const $ = (sel, root = document) => root.querySelector(sel);
   const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
 
@@ -23,6 +28,7 @@
   ];
   const GUIDE_NAV = [
     ["gameplay", "玩法入门", "gameplay.html", "盟战、龙脉与赛季玩法一步一步看"],
+    ["power", "威能转血攻略", "index.html?guide=power", "看哪些加成能给队友加血"],
     ["longmai", "各类武将技能加成", "longmai.html", "无需上阵的资源与属性加成"],
     ["yinghun", "英魂／天赋搭配", "yinghun.html", "精选英魂与第四槽天赋建议"],
     ["mount", "超凡者推荐", "mount.html", "效果与适用对象"],
@@ -31,7 +37,7 @@
     ["catalog-hero", "武将图鉴", "catalog.html?category=hero", "全部已投放武将及技能"],
     ["weapon", "专武图鉴", "weapon.html", "各星级属性与契约技能"],
     ["catalog-mount", "超凡者图鉴", "catalog.html?category=mount", "星级、属性、技能与记忆"],
-    ["catalog-soul", "英魂图鉴", "catalog.html?category=soul", "全部套装与部位模板"],
+    ["catalog-soul", "英魂图鉴", "catalog.html?category=soul", "套装技能和各部位属性"],
     ["catalog-talent", "天赋图鉴", "catalog.html?category=talent", "龙魂天赋及技能变体"],
   ];
   const NAV = [["index", "首页", "index.html"], ...CATALOG_NAV, ...GUIDE_NAV, ...TIER_NAV];
@@ -113,7 +119,7 @@
           ).join("")}
         </nav>
         <button class="search-trigger" id="searchTrigger" type="button" aria-label="全站搜索">
-          <span class="search-ico">⌕</span><span class="search-label">搜索武将 / 配置</span
+          <span class="search-ico">⌕</span><span class="search-label">搜索武将 / 搭配</span
           ><kbd>/</kbd>
         </button>
         <a
@@ -205,7 +211,7 @@
           </div>
         </div>
         <div class="footer-meta">
-          攻略与图片参考以下资料，并结合当前游戏配置整理。攻略具有时效性，请结合自身养成与版本判断。
+          攻略与图片参考以下资料。搭配建议可根据自己的阵容和养成进度调整。
           <div class="footer-references">
             <span>参考来源：</span>${D.meta.references
               .map(
@@ -619,8 +625,8 @@
         : r.star
           ? r.wuling.length === 1
             ? r.wuling[0].name + "：" + r.star
-            : r.star + "（对应上方武灵体，原表未分别标注）"
-          : (r.customRole ? "本次" : "原表") + "未单列具体星级要求";
+            : r.star + "（适用于上方推荐的武灵体）"
+          : "暂无星级建议";
       fields.push(detailField("推荐武灵体的星级", { text: star }));
     }
     const slots =
@@ -642,8 +648,8 @@
       ${r.souls.length ? detailBlock("英魂推荐" + (r.souls.length > 1 && !r.souls.some((x) => x.context) ? "（按推荐顺序）" : ""), namedRecommendations(r.souls)) : ""}
       ${r.soulNotes.length ? `<p class="recommendation-note">${r.soulNotes.map(esc).join("；")}</p>` : ""}
       ${slots.length ? detailBlock("天赋适配", `<div class="recommendation-talent-slots">${slots.map((slot) => `<div><strong>${esc(slot.slot)}</strong>${namedRecommendations(slot.options)}</div>`).join("")}</div>`) : ""}
-      ${r.talentPlan ? `<details class="recommendation-plan"><summary>原表天赋盘方案</summary><p>${esc(r.talentPlan)}</p></details>` : ""}
-      ${r.notes.length ? `<div class="recommendation-notes"><strong>原表补充说明</strong><ul>${r.notes.map((note) => `<li>${esc(note)}</li>`).join("")}</ul></div>` : ""}
+      ${r.talentPlan ? `<details class="recommendation-plan"><summary>天赋盘方案</summary><p>${esc(r.talentPlan)}</p></details>` : ""}
+      ${r.notes.length ? `<div class="recommendation-notes"><strong>搭配提示</strong><ul>${r.notes.map((note) => `<li>${esc(note)}</li>`).join("")}</ul></div>` : ""}
     </div>`;
   }
 
@@ -789,7 +795,7 @@
         )
         .join("")}</div></details>${
         key === "power"
-          ? '<p class="ability-note">数值为配置效果；lv保留配置中的等级变量，动态数值需随角色实时属性计算。</p>'
+          ? '<p class="ability-note">公式里的 lv 代表等级，实际加成随等级和属性变化。</p>'
           : ""
       }</section>`;
     }
@@ -827,7 +833,7 @@
             .map(esc)
             .join(" · ")}</span></div>`
         : ""
-    }<p class="original-caption">以下为原版配置中的技能说明。</p><div class="original-skills">${p.skills
+    }<div class="original-skills">${p.skills
       .filter((skill) => !skill.label.startsWith("同心技能"))
       .map(
         (skill) =>
@@ -868,9 +874,9 @@
           ? `<p class="detail-official-name">原版：${esc(p.name)}</p>`
           : ""
       }</div></div><div class="detail-jumps"><button data-detail-jump="detail-recommend">推荐与适配</button><button data-detail-jump="detail-summary">总结简介</button><button data-detail-jump="detail-original">原版技能</button></div><div class="detail-body"><section id="detail-recommend" class="role-detail-section"><h2>推荐与适配</h2>${
-        rec || `<p class="detail-empty">原工作簿未单列配置建议。</p>`
+        rec || `<p class="detail-empty">暂无搭配建议。</p>`
       }</section><section id="detail-summary" class="role-detail-section"><h2>总结简介</h2>${
-        summary || `<p class="detail-empty">原工作簿未填写简介，可查看上方岗位与推荐。</p>`
+        summary || `<p class="detail-empty">可参考上方的定位与搭配建议。</p>`
       }</section><section id="detail-original" class="role-detail-section"><h2>原版技能与资料</h2>${originalRoleContent(
         h,
       )}</section></div>`,
@@ -1117,8 +1123,20 @@
 
   // 首页文字修改区：攻略正文、首页标题和说明集中在这个函数内。
   function renderHome() {
-    // 首页跳转按钮：显示文字在左，站内页面地址在右。
-    const links = [...TIER_NAV, ...GUIDE_NAV].map(([, label, href]) => [label, href]);
+    // 首页三组入口复用顶部导航的数据。
+    const entryGroups = [
+      ["tier", "榜单", TIER_NAV],
+      ["guide", "攻略", GUIDE_NAV],
+      ["catalog", "图鉴", CATALOG_NAV],
+    ];
+    const homeEntries = entryGroups.map(([kind, title, items]) => {
+      const links = items.map(([id, label, href]) =>
+        `<a class="btn ${kind === "tier" ? "solid" : "ghost"}" data-entry="${id}" href="${href}">${label}</a>`
+      ).join("");
+      return `<div class="home-entry-group" data-group="${kind}" role="group" aria-label="${title}">
+        <span>${title}</span><div>${links}</div>
+      </div>`;
+    }).join("");
     // 主线推进攻略：每一条字符串对应页面中的一个序号。
     const steps = [
       "先打启示录（打僵尸），推到第7关解锁武将和主线；主线推到2-21解锁所有活动。后续养成武将，然后推主线，推到打不动了再吃快速战斗的仙果升级。",
@@ -1133,7 +1151,7 @@
       "武将的【育成】可以拉。",
       "龙魂的初级／中级／高级／特级的丹，吃满。主c能吃入道丹的吃入道丹，万劫龙心能吃就吃",
       "然后是威能拉满，提升战力。",
-      "攻略上找【威能】是主属性转血威能，提升主属性就能提升所有武将血量，其他武将的威能，全部是直接的百分比属性威能。",
+      "在节奏榜找带「血」字的武将，解锁威能后，按说明提高他的力量、智力或敏捷，就能给队友加血。",
     ];
     // 威能战力攻略：每一条字符串对应页面中的一个序号。
     const power = [
@@ -1143,7 +1161,7 @@
       "加属性的龙魂丹满。",
       "5★专武、战纹也给主属性。",
       "超凡者用飒露紫／神霄雷凰，或者定·Doro。",
-      "英魂可以用5星魏武。",
+      "魏武英魂的风、林、火、山四件都达到 5 星，可激活「百里强袭」，开战前力量、智力、敏捷各加 40%。",
     ];
     // 经验加成攻略：每条的 title 是重点，text 是给玩家看的说明。
     const experienceGuide = [
@@ -1209,15 +1227,7 @@
         kicker: "少回入门攻略",
         title: '<span class="home-title-line">从零开始 <span>成为少回糕手</span></span>',
         desc: "从主线推进到威能养成，按下面的顺序逐步提升。",
-        actions: `<div class="home-entry-group"><span>攻略</span><div>${links
-          .map(
-            ([label, href], i) =>
-              `<a class="btn ${i === 0 ? "solid" : "ghost"}" href="${href}">${label}</a>`,
-          )
-          .join("")}</div></div>
-          <div class="home-entry-group"><span>图鉴</span><div>${CATALOG_NAV.map(
-            ([, label, href]) => `<a class="btn ghost" href="${href}">${label}</a>`,
-          ).join("")}</div></div>`,
+        actions: homeEntries,
       })}
       <div class="home-guide">
         <section class="panel">
@@ -1240,11 +1250,12 @@
         <section class="panel">
           <h2>威能战力攻略</h2>
           <p>
-            主属性转血威能的神将，可以拉主属性。如何识别威能将？在节奏榜中右上角有威字的就是威能将
+            节奏榜里，「威」表示有威能，「血」表示解锁对应威能后，不上阵也能让队友的生命上限变高。这就叫「转血」。
           </p>
           <p class="starter-callout" role="note">
-            <strong>配置用途：</strong>下面为<strong>不上场、用于提升全体战力</strong>的威能工具人配置；需要上场打架的武将，请使用<strong>打架配置</strong>。
+            下面这套适合<strong>不上场、用威能给队友加血</strong>的武将。需要上场打架时，请用实战配置。
           </p>
+          <p><a class="btn ghost" href="index.html?guide=power">查威能转血和技能加成 →</a></p>
           <ol class="starter-steps">
             ${power.map((v) => `<li>${esc(v)}</li>`).join("")}
           </ol>
@@ -1443,7 +1454,7 @@
         desc: "查找龙脉采集、主线经验、副本产量与全体属性增益。每项列明所属武将、技能和生效条件。",
       })}
       <p class="bonus-checked">
-        按2026融合配置核对 · ${esc(D.bonusMeta.checkedAt)} ·
+        更新于 ${esc(D.bonusMeta.checkedAt)} ·
         覆盖${esc(D.bonusMeta.heroCount)}位已投放武将
       </p>
       ${toolbar({ placeholder: "搜索武将 / 技能 / 加成 / 命轮 / 生效方式…" })}
@@ -1467,7 +1478,7 @@
             全体属性增益只收录战斗外、无需编队，或无条件的全体加属性条款；在场光环、血量条件、回合触发等战斗增益不收录。
           </li>
           <li>
-            条目来自已投放武将的配置文本，不将攻击敌方全体、全体回复或负面状态归为全体属性增益。
+            想给队友加生命上限，可以在「威能转血攻略」里查武将。
           </li>
         </ul>
       </div>`;
@@ -1540,7 +1551,7 @@
           )
           .join("")}
       </div>
-      <p class="catalog-source-note">适用建议保留原表内容，请结合当前版本与自身养成判断。</p>`;
+      <p class="catalog-source-note">根据武将定位和养成进度选择搭配。</p>`;
     $(".page-hero").insertAdjacentHTML(
       "afterend",
       '<div class="guide-context"><span>攻略精选 · 搭配建议</span><div><a href="catalog.html?category=soul">查完整英魂图鉴 →</a><a href="catalog.html?category=talent">查完整天赋图鉴 →</a></div></div>',
@@ -1626,7 +1637,7 @@
     <section class="weapon-detail-section"><div class="weapon-section-heading"><h2>各星级基础属性</h2>
       <label class="weapon-strength-label">强化等级 <select id="weaponStrength" aria-label="专武强化等级">${D.weapons.strengthLevels.map((s) => `<option value="${s.level}">${s.level} 级${s.level === 1 ? "（初始）" : ""}</option>`).join("")}</select></label></div>
       <div class="weapon-table-scroll" id="weaponAttributes" tabindex="0" aria-label="各星级属性，可横向滚动">${weaponAttributesTable(entry)}</div>
-      <p class="weapon-note">${esc(D.weapons.note)}</p></section>
+      <p class="weapon-note">这里只算基础属性。突破、战纹等加成另算，技能效果以实战为准。</p></section>
     <section class="weapon-detail-section"><h2>各星级技能</h2>
       <div class="weapon-star-tabs" role="group" aria-label="选择技能星级">${entry.skillsByStar.map((s) => `<button type="button" class="chip ${s.star === 6 ? "active" : ""}" data-weapon-star="${s.star}" aria-pressed="${s.star === 6}">${s.star} 星</button>`).join("")}</div>
       <div id="weaponSkillContent" class="weapon-skill-content" aria-live="polite"></div>
@@ -1841,6 +1852,13 @@
           href: `catalog.html?category=${kind}&id=${entry.id}`,
         }),
       );
+    });
+    out.push({
+      name: "威能转血攻略",
+      meta: "哪些命轮和装备能给队友加血",
+      text: "主属性 面板 血量 加血 开战前 战斗中 场内 场外 生命 力量 敏捷 智力 体力 战力 命轮 共鸣 英魂 英灵 魏武 百里强袭 铁鹰 黑冰誓约 白毦 超凡者 神霄雷凰 飒露紫 Doro 武灵之力",
+      cat: "养成攻略",
+      href: "index.html?guide=power",
     });
     (window.SNVX_GAMEPLAY?.guides || []).forEach((guide) =>
       out.push({
@@ -2091,6 +2109,8 @@
     applyFilter();
   }
   window.SNVX_UI = {
+    lockDialog,
+    unlockDialog,
     esc,
     imgTag,
     openModal,
@@ -2106,6 +2126,26 @@
   buildSearchIndex();
 
   switch (page) {
+    case "power": {
+      // 只有打开攻略时才加载速查表，普通首页和节奏榜不下载这些资料。
+      const style = document.createElement("link");
+      style.rel = "stylesheet";
+      style.href = "assets/css/power.css?v=" + encodeURIComponent(siteRevision);
+      document.head.append(style);
+      const content = $("#content");
+      content.textContent = "正在打开威能攻略…";
+      const loadGuide = (file, next) => {
+        const script = document.createElement("script");
+        script.src = file + "?v=" + encodeURIComponent(siteRevision);
+        script.onload = next;
+        script.onerror = () => {
+          content.innerHTML = '<p class="panel">攻略暂时未能加载，请刷新重试。<a href="index.html">回到首页</a></p>';
+        };
+        document.body.append(script);
+      };
+      loadGuide("assets/power-data.js", () => loadGuide("assets/js/power.js", null));
+      break;
+    }
     case "gameplay":
     case "catalog":
       break;

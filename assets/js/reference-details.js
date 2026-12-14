@@ -1,4 +1,4 @@
-// 从武将推荐里打开资料小窗口；关闭后保留原武将与滚动位置。
+// 攻略正文和节奏榜推荐共用详情小窗。关闭时只恢复对应的上一层。
 (() => {
   "use strict";
   const { esc } = window.SNVX_UI;
@@ -11,11 +11,13 @@
   function close(restore = true) {
     if (!modal?.classList.contains("open")) return;
     request++;
-    modal.classList.remove("open");
-    if (parent) {
-      parent.inert = false;
-      parent.removeAttribute("aria-hidden");
+    if (!parent) {
+      window.SNVX_UI.unlockDialog(modal, restore);
+      return;
     }
+    modal.classList.remove("open");
+    parent.inert = false;
+    parent.removeAttribute("aria-hidden");
     if (restore && opener?.isConnected) opener.focus({ preventScroll: true });
   }
   function ensure() {
@@ -78,9 +80,12 @@
     $("#referenceTitle", m).textContent = title;
     $(".reference-content", m).innerHTML = html;
     $(".modal-panel", m).scrollTop = 0;
-    m.classList.add("open");
+    const closeButton = $("button[data-reference-close]", m);
+    closeButton.setAttribute("aria-label", parent ? "关闭小窗口，返回武将详情" : "关闭详情，返回攻略");
+    if (parent) m.classList.add("open");
+    else if (!m.classList.contains("open")) window.SNVX_UI.lockDialog(m, opener);
     requestAnimationFrame(() => {
-      if (m.classList.contains("open")) $("button[data-reference-close]", m).focus();
+      if (m.classList.contains("open")) closeButton.focus({ preventScroll: true });
     });
     return m;
   }
@@ -127,9 +132,11 @@
     await load();
   }
   document.addEventListener("click", (event) => {
-    const button = event.target.closest("#detailModal [data-reference-kind]");
+    const button = event.target.closest("#detailModal [data-reference-kind], #content.pw [data-reference-kind]");
     if (!button) return;
     event.preventDefault();
+    // 部分触屏浏览器点按钮时不会自动聚焦，显式记录要返回的位置。
+    if (button.closest("#content.pw")) button.focus({ preventScroll: true });
     open({
       kind: button.dataset.referenceKind,
       id: button.dataset.referenceId,
