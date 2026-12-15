@@ -1,7 +1,7 @@
 {
-  "revision": "20261214-pages09",
-  "sourceRevision": "20261214-local39",
-  "builtAt": "2026-12-14T13:14:08.587409",
+  "revision": "20261215-pages10",
+  "sourceRevision": "20261214-local40",
+  "builtAt": "2026-12-15T16:18:11.691146",
   "pages": [
     "index.html",
     "pvp.html",
@@ -24,7 +24,7 @@
   "mode": "public-static-readonly",
   "scripts": {
     "data": "assets/js/site-data.a868be05f451aa38.js",
-    "app": "assets/js/site-app.188cdf77307611f7.js"
+    "app": "assets/js/site-app.b36f040d5213c499.js"
   },
   "portraits": "independent-lazy-images"
 }
